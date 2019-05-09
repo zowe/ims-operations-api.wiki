@@ -9,7 +9,7 @@ Install the IMS Operations API on a Java web application server of your choice. 
 ### Installing on TomEE
 
 •	To manually install the ims.war file on TomEE, copy the file to your TomEE **webapps** folder. Then, the .war file is automatically extracted in the same **webapps** folder.  
-![tomcat webapp image](https://github.com/imsdev/ims-operations-api/blob/master/wiki/tomcatwebapp.png)
+![tomcat webapp image](https://github.com/zowe/ims-operations-api/blob/master/wiki/tomcatwebapp.png)
  
  
 •	To install the ims.war file by using Tomcat Web Application Manager, perform the following steps:
