@@ -2,6 +2,7 @@
 - [App Deployment Use Cases](https://github.com/zowe/ims-operations-api/wiki/Application-Deployment-Use-Cases)
 - [Procedure and Prerequisites](https://github.com/zowe/ims-operations-api/wiki/Procedure-and-Prerequisites)
     * [Building and Installing the IMS Operations API](https://github.com/zowe/ims-operations-api/wiki/Building-and-Installing-the-IMS-Operations-API)
+    * [Security and Authorization](https://github.com/zowe/ims-operations-api/wiki/Security-and-Authorization)
     * [Viewing and Testing the IMS Operations API](https://github.com/zowe/ims-operations-api/wiki/Viewing-and-Testing-the-IMS-Operations-API)
     * [Running the JUnit Test Cases](https://github.com/zowe/ims-operations-api/wiki/Running-the-JUnit-Test-Cases)
 - [List of IMS Commands Implemented](https://github.com/zowe/ims-operations-api/wiki/List-of-IMS-Commands-Implemented)
