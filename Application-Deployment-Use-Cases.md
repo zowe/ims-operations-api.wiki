@@ -14,20 +14,21 @@ Susan, an application developer, needs to add a new feature to an existing IMS a
 
 To refresh existing IMS application resources, Susan issues the stop region API followed by the start region API:
 
-•	Stop the IMS application region
+* Stop the IMS application region
 <p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/region/stop?jobname={jobname}</code>
 
-•	Start the IMS application region
+* Start the IMS application region
 <p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/region/start?jobname={jobname}</code>
 
-•	Verify the application region status
-<p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/region</code>
+* Verify the application region status
+<p><t><code>GET {host}:{port}/ims/apis/v1/{imsplex}/region</code>
 
 If the transaction or program resource does not run properly, Susan might need to restart the resource. To do this, she can invoke the following APIs to start, stop, or query the transaction or program resources:
 
 •	Query the IMS program
-<p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/pgm?name={appname}&show=STATUS</code>
+<p><t><code>GET {host}:{port}/ims/apis/v1/{imsplex}/pgm?name={appname}&show=STATUS</code>
 
 •	Query the IMS transaction
-<p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/tran?name={traname}&show=STATUS</code>
+<p><t><code>GET {host}:{port}/ims/apis/v1/{imsplex}/tran?name={traname}&show=STATUS</code>
   
+To start or stop the resources, Susan can invoke additional APIs outlined in the OpenAPI documentation.
