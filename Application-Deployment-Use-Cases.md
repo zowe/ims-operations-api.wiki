@@ -25,7 +25,9 @@ To refresh existing IMS application resources, Susan issues the stop region API 
 
 If the transaction or program resource does not run properly, Susan might need to restart the resource. To do this, she can invoke the following APIs to start, stop, or query the transaction or program resources:
 
-<p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/pgm?names={appname}&show=STATUS</code>
+•	Query the IMS program
+<p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/pgm?name={appname}&show=STATUS</code>
 
-<p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/tran?names={traname}&show=STATUS</code>
+•	Query the IMS transaction
+<p><t><code>{host}:{port}/ims/apis/v1/{imsplex}/tran?name={traname}&show=STATUS</code>
   
