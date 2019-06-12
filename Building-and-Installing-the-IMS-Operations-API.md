@@ -23,3 +23,7 @@ Install the IMS Operations API on a Java web application server of your choice. 
 ### Installing on Websphere Liberty
 
 To install the IMS Operations API on WebSphere Liberty, place the ims.war file in the **dropins** folder of your Liberty runtime. Then, when you start Liberty, the **dropins** folder is automatically scanned by Liberty, and the WAR files in the folder are automatically deployed.
+
+### Setting up Security and Authorization
+
+The IMS Operations API uses basic authentication, handled by the Application Server Container. The API defines a set of roles with different permissions that a user must be assigned to. For more information, consult the Security and Authorization page.  
