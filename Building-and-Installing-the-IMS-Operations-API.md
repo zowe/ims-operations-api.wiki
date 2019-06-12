@@ -26,4 +26,4 @@ To install the IMS Operations API on WebSphere Liberty, place the ims.war file i
 
 ### Setting up Security and Authorization
 
-The IMS Operations API uses basic authentication, handled by the Application Server Container. The API defines a set of roles with different permissions that a user must be assigned to. For more information, consult the Security and Authorization page.  
+The IMS Operations API uses basic authentication, handled by the Application Server Container. The API defines a set of roles with different permissions that a user must be assigned to. For more information, consult the [Security and Authorization](https://github.com/zowe/ims-operations-api/wiki/Security-and-Authorization) page.  
