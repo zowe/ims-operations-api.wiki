@@ -29,8 +29,10 @@ Tomcat by default puts user credentials in the *tomcat-users.xml* file located i
 
 ![tomcat user xml image](https://github.com/zowe/ims-operations-api/blob/master/wiki/tomcatusers.png)
 
-Creating an entry is as easy as adding a <user> xml tag with *username*, *password*, and *roles* attributes. 
+For example:
+     `<user password="password" roles="ims-admin" username="admin"/>`
 
+Creating an entry is as easy as adding a <user> xml tag with *username*, *password*, and *roles* attributes. 
 
 ## Websphere Liberty Setup
 
