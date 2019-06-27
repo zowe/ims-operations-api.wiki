@@ -7,6 +7,7 @@ Before you install the IMS Operations API, ensure that the following prerequisit
 * [IMS Connect](https://www.ibm.com/support/knowledgecenter/en/SSEPH2_15.1.0/com.ibm.ims15.doc.ccg/ims_ct_intro.htm) is configured and [IMS Connect support for IMSplex is installed](https://www.ibm.com/support/knowledgecenter/en/SSEPH2_15.1.0/com.ibm.ims15.doc.ccg/ims_ct_imsplex_install.htm)
  ** Note: The IMS Operations API requires the use of HWSCSLO1 user message exit in IMS Connect instead of HWSCSL00. 
 * A Java web application server, such as [WebSphere Liberty](https://developer.ibm.com/wasdev/downloads/download-latest-stable-websphere-liberty-runtime/) or [Apache TomEE version 8.0.0-M1 or later](http://tomee.apache.org/download-ng.html), is installed.
+* If you are building the application yourself, you must build with the full Oracle Java 8 SDK. Open source libraries such as OpenJDK will not work. 
 
 ## Procedure
 
