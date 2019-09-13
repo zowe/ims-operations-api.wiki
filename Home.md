@@ -8,3 +8,5 @@ Because the REST APIs can be called from a familiar environment, the learning cu
 
 Also, because you can write scripts that use the Zowe CLI commands, which, in turn, call the IMS Operations API, you can use the Zowe CLI commands and REST APIs to implement an automated CI/CD pipeline for building, delivering, and testing your IMS applications.
 
+The IMS Operations API is a Spring Boot application which includes an embedded Tomcat server. It is packaged into a runnable jar file. Simply run it as any other generic runnable jar application. 
+
