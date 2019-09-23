@@ -4,7 +4,7 @@ You can view and test in Swagger UI, which you can access in a web browser, the 
 
 1.	Ensure that the application server that you deployed the IMS Operations API on is started.
 2.	In a web browser, enter the following URL:  
-   ```http://{host}:{port}/ims```
+   ```http://{host}:{port}/ims/apis/v1/api-docs?url=/ims/apis/v1/openapi.yaml```
 3.	To test an API, expand an endpoint, click **Try it out**, and specify the API parameters. Then, click **Execute**.  
 
 
