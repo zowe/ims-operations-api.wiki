@@ -1,4 +1,4 @@
-The IMS Operations API uses basic authentication. In order to run the API you will need to setup authentication in your application server. Doing so requires setting up a user registry and assigning users to the predefined authorization roles
+The IMS Operations API uses basic authentication. In order to run the API you will need to modify the user registry to include credentials. The user registry (users.xml) is located in the src/main/resources folder in the workspace. In the compiled jar, it's located in BOOT-INF/classes.
 
 The API currently defines these authorization roles:
 
@@ -28,6 +28,8 @@ The credentials are stored in the **users.xml** file in the src/main/resources f
 
 Example:
 <code>&lt;user username="admin" password="cGFzc3dvcmQ=" role="ims-admin" /&gt;</code> 
+
+NOTE: You must encode the password with Base 64 encoding. 
 
 
 
